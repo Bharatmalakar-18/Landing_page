@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+
+    <title>शर्मा इलेक्ट्रिकल्स | इलेक्ट्रिशियन सेवा</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <header>
+        <div class="logo">⚡ धर्मेन्द्र इलेक्ट्रिकल्स</div>
+        <a class="call" href="tel:+918815299918">📞 कॉल</a>
+    </header>
+
+    <div class="hero">
+
+        <h1>
+            घर की वायरिंग, छतरी (DTH) सेटिंग और इलेक्ट्रिकल सामान
+        </h1>
+
+        <p>
+            आपकी बिजली संबंधी सभी समस्याओं का समाधान।
+        </p>
+
+        <div class="actions">
+            <a class="btn green" href="https://wa.me/918815299918">
+                💬 WhatsApp
+            </a>
+
+            <a class="btn yellow" href="tel:+9191XXXXXXXXXX">
+                📞 कॉल करें
+            </a>
+        </div>
+
+    </div>
+
+    <section>
+
+        <div class="heading">🎬 हमारी दुकान और सेवाएँ</div>
+
+        <div class="video">
+           <video src=""></video>
+        </div>
+
+        <div class="caption">
+            अच्छी सेवा और उचित दाम — एक ही जगह।
+        </div>
+
+    </section>
+
+    <section>
+
+        <div class="heading">🔧 हमारी सेवाएँ</div>
+
+        <div class="grid">
+
+            <div class="service"
+                onclick="chooseService('अंदर वायरिंग (Underground)')">
+                <div class="ico">🏠</div>
+                <b>अंदर वायरिंग</b>
+            </div>
+
+            <div class="service"
+                onclick="chooseService('बाहर वायरिंग (Open Wiring)')">
+                <div class="ico">🔌</div>
+                <b>बाहर वायरिंग</b>
+            </div>
+
+            <div class="service"
+                onclick="chooseService('छतरी (DTH) सेटिंग')">
+                <div class="ico">📡</div>
+                <b>छतरी (DTH) सेटिंग</b>
+            </div>
+
+            <div class="service"
+                onclick="chooseService('सभी वायर व बिजली सामान')">
+                <div class="ico">⚡</div>
+                <b>वायर व बिजली सामान</b>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="booking">
+
+        <div class="heading">📲 तुरंत बुकिंग करें</div>
+
+        <div class="booking">
+
+            <input
+                id="customer"
+                type="text"
+                placeholder="अपना नाम लिखें">
+
+            <select id="service">
+
+                <option value="">सेवा चुनें</option>
+
+                <option>अंदर वायरिंग (Underground)</option>
+
+                <option>बाहर वायरिंग (Open Wiring)</option>
+
+                <option>छतरी (DTH) सेटिंग</option>
+
+                <option>सभी वायर व बिजली सामान</option>
+
+            </select>
+
+            <button class="book" onclick="bookNow()">
+                💬 WhatsApp पर बुक करें
+            </button>
+
+        </div>
+
+    </section>
+
+    <footer>
+        📍 दुकान का छोटा पता, शहर
+        <br>
+        ⏰ समय: सुबह 9 बजे से रात 8 बजे तक
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
